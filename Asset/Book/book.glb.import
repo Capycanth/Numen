@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bu4artmmgntvy"
-path="res://.godot/imported/brown_brown_book.glb-9dcc4437c9d7cfac6d8a27a60d94d140.scn"
+uid="uid://thnq0tkxvtla"
+path="res://.godot/imported/book.glb-6beae4b50aefcbed3c3ef1bf4035d698.scn"
 
 [deps]
 
-source_file="res://Asset/Book/brown_brown_book.glb"
-dest_files=["res://.godot/imported/brown_brown_book.glb-9dcc4437c9d7cfac6d8a27a60d94d140.scn"]
+source_file="res://Asset/Book/book.glb"
+dest_files=["res://.godot/imported/book.glb-6beae4b50aefcbed3c3ef1bf4035d698.scn"]
 
 [params]
 

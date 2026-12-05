@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dotullqi8ipyo"
-path.s3tc="res://.godot/imported/brown_gold_book_book_pages.png-5a7c18dee7e67e86756bb10ae54d4651.s3tc.ctex"
+uid="uid://dwol0u5vm78ot"
+path.s3tc="res://.godot/imported/book_book_pages.png-4ac66b4c176e8fb026a468e3e1eda25c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Asset/Book/brown_gold_book_book_pages.png"
-dest_files=["res://.godot/imported/brown_gold_book_book_pages.png-5a7c18dee7e67e86756bb10ae54d4651.s3tc.ctex"]
+source_file="res://Asset/Book/book_book_pages.png"
+dest_files=["res://.godot/imported/book_book_pages.png-4ac66b4c176e8fb026a468e3e1eda25c.s3tc.ctex"]
 
 [params]
 
