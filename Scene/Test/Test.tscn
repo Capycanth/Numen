@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bg2mhw5v1bl2a"]
 
 [ext_resource type="PackedScene" uid="uid://cbugkholjgcmx" path="res://Scene/Book/Book.tscn" id="1_0lwbr"]
-[ext_resource type="Resource" uid="uid://dyhn8xch2pyo0" path="res://Resource/Book/Test_Book.tres" id="2_ajmn7"]
-[ext_resource type="Resource" uid="uid://cpa4ddb6q1ycf" path="res://Resource/Book/Orlam.tres" id="3_os4f8"]
+[ext_resource type="Resource" uid="uid://dyhn8xch2pyo0" path="res://Resource/BookData/Test_Book.tres" id="2_ajmn7"]
+[ext_resource type="Resource" uid="uid://cpa4ddb6q1ycf" path="res://Resource/BookData/Orlam.tres" id="3_os4f8"]
 
 [node name="Test" type="Node3D" unique_id=459415620]
 
